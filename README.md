@@ -4,6 +4,11 @@ This project demonstrates how to build an Agentic workflow in Node.js using **Ol
 
 While the official `@anthropic-ai/sdk` connects to the Anthropic API, this demo shows how to implement a similar `Agent` class that connects to a locally running Ollama instance, enabling usage of "Agent" capabilities (like Tool Calling) without external dependencies or costs.
 
+#### Example Response
+
+<img width="829" height="409" alt="image" src="https://github.com/user-attachments/assets/6424c3f3-18b1-4cee-8331-dabeb5b5b54d" />
+
+
 ## Prerequisites
 
 1. **Install Ollama**: [Download Ollama](https://ollama.com/)
