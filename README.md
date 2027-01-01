@@ -52,3 +52,15 @@ Select a number to see the Agent in action.
 ## "Claude Agent SDK" Note
 
 The term "Claude Agent SDK" typically refers to using Anthropic's models for agentic tasks. Since Anthropic's SDK is specific to their API, this demo allows you to use similar **Agentic Patterns** (like the `Agent` class abstraction and `tools` array) but backed by your own local hardware using Ollama.
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
